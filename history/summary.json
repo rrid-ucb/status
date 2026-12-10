@@ -24,19 +24,19 @@
     "url": "https://dev.rrid-ucb.org",
     "icon": "https://icons.duckduckgo.com/ip3/dev.rrid-ucb.org.ico",
     "slug": "dev",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 355,
-    "timeDay": 6650,
-    "timeWeek": 1820,
-    "timeMonth": 626,
-    "timeYear": 355,
+    "time": 354,
+    "timeDay": 4486,
+    "timeWeek": 1635,
+    "timeMonth": 611,
+    "timeYear": 354,
     "dailyMinutesDown": {
-      "2026-12-10": 0
+      "2026-12-10": 5
     }
   },
   {
