@@ -26,18 +26,16 @@
     "slug": "dev",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 354,
     "timeDay": 4486,
     "timeWeek": 1635,
     "timeMonth": 611,
     "timeYear": 354,
-    "dailyMinutesDown": {
-      "2026-12-10": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Admin",
