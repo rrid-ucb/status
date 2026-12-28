@@ -8,8 +8,14 @@ sites:
     url: https://staging.rrid-ucb.org
   - name: Dev
     url: https://dev.rrid-ucb.org
+    # Closed to the public on purpose, so a refusal is the right answer.
+    expectedStatusCodes:
+      - 403
   - name: Admin
     url: https://admin.rrid-ucb.org/admin
+    # Closed to the public on purpose, so a refusal is the right answer.
+    expectedStatusCodes:
+      - 403
   - name: Production
     url: https://rrid-ucb.org
   - name: API Health
