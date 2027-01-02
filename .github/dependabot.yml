@@ -1,6 +1,18 @@
+# One pull request for small updates and one for big version jumps, so updates bring few notifications.
+# Big jumps wait until after the pilot launch (rrid-ucb/rrid-summer2026-webapp#425).
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
+    groups:
+      security-fixes:
+        applies-to: security-updates
+        patterns: ["*"]
+      small-updates:
+        patterns: ["*"]
+        update-types: [minor, patch]
+      big-jumps:
+        patterns: ["*"]
+        update-types: [major]
